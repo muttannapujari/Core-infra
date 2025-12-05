@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Core Infrastructure | Railway & Construction Projects</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Poppins', sans-serif; color: #1f2933; line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+
+    header {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('railway-background.jpg') center/cover no-repeat;
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 8%;
+      background: rgba(0,0,0,0.35);
+      backdrop-filter: blur(6px);
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .nav ul {
+      list-style: none;
+      display: flex;
+      gap: 28px;
+    }
+
+    .nav ul li a { font-weight: 500; }
+
+    .hero {
+      padding: 0 8% 80px;
+      max-width: 1200px;
+    }
+
+    .hero h1 {
+      font-size: 52px;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      max-width: 520px;
+      opacity: 0.9;
+      margin-bottom: 34px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 34px;
+      background: #1f9d55;
+      color: #fff;
+      border-radius: 40px;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+
+    .btn:hover { background: #168046; }
+
+    section {
+      padding: 80px 8%;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-title h2 { font-size: 36px; margin-bottom: 10px; }
+    .section-title p { opacity: 0.7; }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 28px;
+    }
+
+    .card {
+      padding: 32px;
+      border-radius: 18px;
+      background: #f8fafc;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.06);
+    }
+
+    .card h3 { margin-bottom: 12px; }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 26px;
+    }
+
+    .project {
+      height: 220px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #334e68, #627d98);
+      color: #fff;
+      display: flex;
+      align-items: flex-end;
+      padding: 20px;
+      font-weight: 600;
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .about img {
+      width: 100%;
+      border-radius: 22px;
+    }
+
+    .contact-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    input, textarea {
+      padding: 14px 16px;
+      border-radius: 10px;
+      border: 1px solid #d1d5db;
+      font-family: inherit;
+    }
+
+    textarea { resize: none; height: 120px; }
+
+    footer {
+      background: #0f172a;
+      color: #fff;
+      text-align: center;
+      padding: 30px 8%;
+      font-size: 14px;
+      opacity: 0.85;
+    }
+
+    @media (max-width: 850px) {
+      .hero h1 { font-size: 40px; }
+      .about, .contact-wrapper { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">CORE INFRASTRUCTURE</div>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <div class="hero">
+    <h1>SHREE.SANDEEP.S.SAKHARE  ASSOCIATE</h1>
+    <h1 style="font-size: 20px;">Building Strong Railway & Infrastructure Projects
+<br></h1>
+    <p>Core Infrastructure delivers high-quality railway construction, civil works, and infrastructure development with precision, safety, and reliability.</p>
+    <a href="#contact" class="btn">Get Started</a>
+  </div>
+</header>
+
+<section id="services">
+  <div class="section-title">
+    <h2>Our Services</h2>
+    <p>Complete Infrastructure & Railway Solutions</p>
+  </div>
+  <div class="services">
+    <div class="card">
+      <h3>Railway Construction</h3>
+      <p>Track laying, earthwork, drainage systems, and railway electrification support.</p>
+    </div>
+    <div class="card">
+      <h3>Civil Infrastructure</h3>
+      <p>Roads, bridges, culverts, foundations, and reinforced concrete structures.</p>
+    </div>
+    <div class="card">
+      <h3>Project Management</h3>
+      <p>Complete EPC services, planning, safety, and quality control.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="section-title">
+    <h2>Recent Projects</h2>
+    <p>Trusted by government and private clients</p>
+  </div>
+  <div class="projects">
+    <div class="project">Railway Track Expansion</div>
+    <div class="project">Railway Bridge Expansion</div>
+    <div class="project">Railway Fencing Expansion</div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-title">
+    <h2>About Core Infrastructure</h2>
+    <p>Experience, strength, and reliability</p>
+  </div>
+  <div class="about">
+    <img src="https://www.devdiscourse.com/remote.axd?https://devdiscourse.blob.core.windows.net/aiimagegallery/26_06_2024_13_12_16_856456.png?width=920&format=webp" alt="Construction Team">
+    <div>
+      <p>Core Infrastructure is a fast-growing construction and railway infrastructure company delivering high-quality engineering solutions across India. With a strong workforce, modern machinery, and expert project management, we ensure timely and safe project execution.</p>
+      <p><br>We follow strict quality control, safety standards, and government compliance at every project stage.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-title">
+    <h2>Contact Us</h2>
+    <p>Let's discuss your project</p>
+  </div>
+  <div class="contact-wrapper">
+    <div>
+      <h3>Office Address</h3>
+      <p>Core Infrastructure<br>
+      Miraj-Sangli Road Vishrambhag 100Feet Road Near The london shek<br>
+      Sangli, Maharashtra – 416413</p>
+      <p><br><strong>Phone:</strong> +91-9096423333<br>
+      <strong>Email:</strong> coreinfra999@gmail.com</p>
+    </div>
+
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <input type="text" placeholder="Project Type">
+      <textarea placeholder="Your Message"></textarea>
+      <button class="btn" type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  © 2025 Core Infrastructure. All Rights Reserved.
+</footer>
+
+</body>
+</html>
